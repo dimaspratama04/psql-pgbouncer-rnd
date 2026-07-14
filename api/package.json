@@ -1,0 +1,16 @@
+{
+  "name": "bun-pgbouncer-api",
+  "version": "1.0.0",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {
+    "postgres": "^3.4.4"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}

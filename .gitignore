@@ -1,0 +1,45 @@
+# Dependencies
+node_modules
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Environment Variables (Secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun.log
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Database / Docker Volumes (Jika di masa depan Anda melakukan volume mount data DB ke lokal)
+data/
+pgdata/
+postgres-data/
+*.rdb
+
+# Misc
+.DS_Store
+coverage/
+.nyc_output/
